@@ -341,7 +341,7 @@ def extract_bill_with_gemini(image_bytes: bytes, mime_type: str, api_key: str) -
         "monthly_kwh (number or null), import_tariff (number or null), billing_period_days (number or null)."
     )
     resp = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="openai/gpt-oss-120b",
         contents=[
             genai_types.Part.from_bytes(data=image_bytes, mime_type=mime_type),
             prompt,
