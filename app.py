@@ -509,4 +509,4 @@ with tab2:
 
     mdf = calc["monthly_df"]
     fig_m = go.Figure()
-    fig_m.add_trace(go.Bar(x
+    fig_m.add_trace(go.Bar(x))
